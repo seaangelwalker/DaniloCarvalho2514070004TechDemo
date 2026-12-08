@@ -1,0 +1,4 @@
+repository "DaniloCarvalho2514070004TechDemo/DaniloCarvalho2514070004TechDemo@4674063530155@cloud"
+  path "/"
+    br "/main"
+    co "/main"
